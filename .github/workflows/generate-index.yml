@@ -52,7 +52,7 @@ jobs:
             });
           }
           </script>" >> "$OUTPUT"
-
+          echo "  <link rel="icon" type="image/jpeg" href="LetterD.jpg">
           echo "</head><body>" >> "$OUTPUT"
           echo "<h1>Bob Drinks</h1>" >> "$OUTPUT"
           echo "<input type='text' id='search' onkeyup='filterFiles()' placeholder='Search files...'>" >> "$OUTPUT"
